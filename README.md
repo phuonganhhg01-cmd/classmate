@@ -1,18 +1,18 @@
 # CLASSMATE
 
-CLASSMATE là website quản lý lớp học dành cho giáo viên, ban cán sự và học sinh.
+CLASSMATE – website quản lý lớp học dành cho giáo viên, ban cán sự và học sinh.
 
-## Tính năng
-- Đăng nhập demo theo 3 vai trò
-- Trang tổng quan và bảng xếp hạng
-- Quản lý 42 học sinh
-- Gửi, duyệt và từ chối báo cáo
-- Quản lý khiếu nại
-- Tổng kết tuần và tài khoản học sinh
-- Giao diện responsive trên điện thoại và máy tính
+## Mở website
+- Mã nguồn chính: `index.html`
+- GitHub Pages: https://phuonganhhg01-cmd.github.io/classmate/
 
-## Chạy trang web
-Mở `index.html` trực tiếp hoặc bật GitHub Pages từ nhánh `main`, thư mục `/ (root)`.
+## Chức năng demo
+- Đăng nhập bằng vai trò: giáo viên, ban cán sự, học sinh
+- Quản lý danh sách học sinh
+- Báo cáo, duyệt và từ chối
+- Bảng xếp hạng
+- Khiếu nại
+- Cài đặt quy tắc điểm
 
 ## Giấy phép
-MIT License. Xem file `LICENSE`.
+MIT License.
